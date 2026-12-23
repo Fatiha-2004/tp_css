@@ -11,3 +11,7 @@ div p span {
   font-size: 1.5em;    /* 1.5 x 24 = 36px */    
   color: #e74c3c; 
 }
+div p.racine {    
+  font-size: 2rem;     /* 2 x 10 = 20px */    
+  color: #0b6fbf; 
+}
