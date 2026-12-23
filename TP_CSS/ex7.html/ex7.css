@@ -1,6 +1,32 @@
-/* Feuille de style additionnelle : TP_CSS/ex7.html/ex7.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+h1 { 
+  text-align: center; 
+} 
+h2 { 
+  text-align: left; 
+} 
+h3 { 
+  text-align: right; 
 }
-*/
+h1 { 
+  text-align: center; 
+} 
+h2 { 
+  text-align: left; 
+} 
+h3 { 
+  text-align: right; 
+}
+span { 
+  display: inline-block; 
+  width: 12px; 
+  height: 12px; 
+  background-color: #e74c3c; 
+}
+p { 
+  font-size: 28px; 
+  margin: 8px 0; 
+} 
+.j { 
+  font-size: 16px; 
+}
+
