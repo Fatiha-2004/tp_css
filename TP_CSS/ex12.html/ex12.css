@@ -1,0 +1,46 @@
+body { 
+  margin: 0; 
+  font-family: 'Helvetica Neue', Arial, sans-serif; 
+  background-color: #f1f4f8; 
+} 
+h1, h2, h3, p { 
+  margin: 0 0 6px 0; 
+}
+header { 
+  width: 100vw; 
+  height: 12vh; 
+  background-color: #0b6fbf; 
+  color: white; 
+  text-align: center; 
+  border-radius: 1vmin; 
+} 
+header h1 { 
+  line-height: 12vh; 
+}
+.hero {   
+  width: 90vw;    
+  height: 40vh;    
+  margin: 10px auto;    
+  background-color: #ffffff;    
+  color: #0b6fbf;    
+  font-size: 1rem;    
+  border-radius: 2vmin;    
+  text-align: center; 
+} 
+.hero h2 { 
+  font-size: 1.8rem; 
+}
+.hero {    
+  width: 90vw;    
+  height: 40vh;    
+  margin: 10px auto;    
+  background-color: #ffffff;    
+  color: #0b6fbf;    
+  font-size: 1rem;    
+  border-radius: 2vmin;    
+  text-align: center; 
+} 
+.hero h2 { 
+  font-size: 1.8rem; 
+}
+
