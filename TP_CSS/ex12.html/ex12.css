@@ -43,4 +43,13 @@ header h1 {
 .hero h2 { 
   font-size: 1.8rem; 
 }
+.rtl-demo {    
+  direction: rtl;    
+  unicode-bidi: bidi-override;    
+  margin: 8px;    
+  padding: 10px;    
+  background-color: #fff8e6;    
+  color: #c67b00;    
+  border-radius: 1vmax; 
+}
 
